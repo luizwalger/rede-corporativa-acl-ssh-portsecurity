@@ -1,0 +1,5 @@
+senha EXEC: SenhaForte123!
+
+senha EXEC Privilegiado: SenhaEnable123
+
+SW1.empresa.local
