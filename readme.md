@@ -86,7 +86,7 @@ clear port-security sticky e reativação das portas<br>
 validação port-security no MAC address correto<br>
 ![validação port-security no MAC address correto](evidencias/07.4-problema-port-security-depois.png)
 
-violação de port-securit (err-disabled) <br>
+violação de port-security (err-disabled) <br>
 ![violação de port-securit (err-disabled)](evidencias/07.5-problema-port-security-violacao.png)
 
 validação de porta off <br>
