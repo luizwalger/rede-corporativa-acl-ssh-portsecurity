@@ -74,31 +74,28 @@ permit ip any any
 - Causa: o port security só reage quando chega um quadro com outro MAC, e o teste foi feito fora de ordem, o switch aprendeu o MAC dele no lugar do antigo, então ele não entendeu que houve violação.
 - Solução: limpei os MACs aprendidos com `clear port-security sticky`, reativei a porta com `shutdown` e `no shutdown` e refiz o teste na ordem certa: ping do PC autorizado para o switch aprender o MAC, troca de PC e ping no PC novo. Guardei os prints de antes (contador 0) e depois (`Secure-shutdown`, contador 1) em `evidencias/`.
 
-Port-security sem violação
+Port-security sem violação <br>
 ![Port-security sem violação](evidencias/07.1-problema-port-security-pos-troca-secure-up.png)
 
-ipconfig para comparar o MAC address
+ipconfig para comparar o MAC address <br>
 ![ipconfig para comparar o MAC address](evidencias/07.2-problema-port-security-ipconfig.png)
 
-clear port-security sticky e reativação das portas
+clear port-security sticky e reativação das portas<br>
 ![clear port-security sticky e reativação das portas](evidencias/07.3-problema-resolvido-port-security-sticky.png)
 
-validação port-security no MAC address correto
+validação port-security no MAC address correto<br>
 ![validação port-security no MAC address correto](evidencias/07.4-problema-port-security-depois.png)
 
-violação de port-securit (err-disabled
+violação de port-securit (err-disabled) <br
 ![violação de port-securit (err-disabled)](evidencias/07.5-problema-port-security-violacao.png)
 
-validação err-disabled
-![validação err-disabled](evidencias/07.6-problema-err-disabled.png)
-
-validação de porta off
+validação de porta off <br
 ![validação de porta off](evidencias/07.7-problema-port-security-mac-address.png)
 
-validação de erro no ping do pc desabilitado
+validação de erro no ping do pc desabilitado<br
 ![validação de erro no ping do pc desabilitado](evidencias/07.8-problema-resolvido-port-security-ping-porta-trocada.png)
 
-topologia do teste
+topologia do teste<br
 ![topologia do teste](evidencias/07-test-port-security.png)
 
 ## Como reproduzir
