@@ -86,16 +86,16 @@ clear port-security sticky e reativação das portas<br>
 validação port-security no MAC address correto<br>
 ![validação port-security no MAC address correto](evidencias/07.4-problema-port-security-depois.png)
 
-violação de port-securit (err-disabled) <br
+violação de port-securit (err-disabled) <br>
 ![violação de port-securit (err-disabled)](evidencias/07.5-problema-port-security-violacao.png)
 
-validação de porta off <br
+validação de porta off <br>
 ![validação de porta off](evidencias/07.7-problema-port-security-mac-address.png)
 
-validação de erro no ping do pc desabilitado<br
+validação de erro no ping do pc desabilitado <br>
 ![validação de erro no ping do pc desabilitado](evidencias/07.8-problema-resolvido-port-security-ping-porta-trocada.png)
 
-topologia do teste<br
+topologia do teste<br>
 ![topologia do teste](evidencias/07-test-port-security.png)
 
 ## Como reproduzir
